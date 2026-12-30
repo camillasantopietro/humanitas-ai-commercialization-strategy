@@ -41,8 +41,8 @@ The proposed commercialization strategy was developed with reference to a €3 m
 
 | File | Description |
 |---|---|
-| `strategic-plan.pdf` | Full strategic plan, including financial assumptions, proposed initiatives, stakeholder analysis, competitive benchmarking, KPIs, and bibliography |
-| `presentation.pdf` | Executive presentation summarizing the proposed strategic initiatives |
+| [Strategic Plan Humanitas AI Center.pdf](<Strategic Plan Humanitas AI Center.pdf>) | Full strategic plan |
+| [Strategic Plan Humanitas AI Center Presentation.pdf](<Strategic Plan Humanitas AI Center Presentation.pdf>) | Executive presentation |
 
 
 ## Disclaimer
